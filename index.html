@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>123AB Flight School</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #1f2933;
+      background-color: #f8fafc;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.1rem;
+      margin-top: 0.5rem;
+    }
+    nav {
+      background: #020617;
+      padding: 0.75rem;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+    }
+    nav a {
+      color: #e5e7eb;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 3rem 1.5rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #1e3a8a;
+      margin-bottom: 1rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    footer {
+      background: #020617;
+      color: #9ca3af;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    .cta {
+      background: #1e3a8a;
+      color: white;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      border-radius: 12px;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 1.5rem;
+      background: white;
+      color: #1e3a8a;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .cta a:hover {
+      background: #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>123AB Flight School</h1>
+  <p>Professional Part 61 Flight Training at East Texas Regional Airport (KGGG)</p>
+</header>
+
+<nav>
+  <div>
+    <a href="#about">About</a>
+    <a href="#training">Training</a>
+    <a href="#fleet">Fleet</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div>
+    <a href="discovery.html" style="background:#1e3a8a; color:white; padding:0.5rem 1rem; border-radius:999px; text-decoration:none; font-weight:bold;">Schedule a Discovery Flight</a>
+  </div>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    123AB Flight School is a Part 61 flight training provider based at
+    <strong>East Texas Regional Airport (KGGG)</strong>. We offer flexible,
+    personalized instruction tailored to your schedule and learning style.
+    Whether you are starting from zero time or advancing your ratings, our
+    experienced instructors emphasize safety, professionalism, and real-world
+    flying skills.
+  </p>
+</section>
+
+<section id="training">
+  <h2>Part 61 Training Programs</h2>
+  <p>
+    As a Part 61 flight school, we provide one-on-one instruction with flexible
+    scheduling and customized lesson plans. This approach allows students to
+    train at their own pace while meeting all FAA requirements.
+  </p>
+  <div class="cards">
+    <div class="card">
+      <h3>Private Pilot License (PPL)</h3>
+      <p>Start your aviation journey with hands-on training designed around your schedule.</p>
+    </div>
+    <div class="card">
+      <h3>Instrument Rating (IR)</h3>
+      <p>Build confidence and precision flying under IFR in real-world conditions.</p>
+    </div>
+    <div class="card">
+      <h3>Commercial Pilot</h3>
+      <p>Advanced training focused on professionalism and career-oriented flying.</p>
+    </div>
+    <div class="card">
+      <h3>CFI / CFII Preparation</h3>
+      <p>Instructor training that emphasizes strong teaching skills and aeronautical knowledge.</p>
+    </div>
+  </div>
+</section>
+
+<section id="fleet">
+  <h2>Aircraft & Pricing</h2>
+  <p>
+    Training is conducted in a well-maintained <strong>Cessna 172</strong>, ideal
+    for both VFR and IFR instruction.
+  </p>
+  <div class="cards">
+    <div class="card">
+      <h3>Cessna 172</h3>
+      <p><strong>$175 per hour</strong> (wet)</p>
+    </div>
+    <div class="card">
+      <h3>Flight Instructor</h3>
+      <p><strong>$50 per hour</strong></p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Schedule a Discovery Flight</h2>
+  <p class="subheading" style="text-align:center; font-size:0.95rem; letter-spacing:0.05em; text-transform:uppercase; color:#475569;">With a Certified Flight Instructor</p>
+  <div class="intro" style="text-align:center; font-size:1.1rem; margin-bottom:1.5rem;">
+    <ul class="features" style="list-style:disc; padding-left:1.5rem; margin-top:0; margin-bottom:1rem;">
+      <li>Duration: 1.5 hours total</li>
+      <li>No experience required</li>
+    </ul>
+    <b>Intro Flight: $200</b> &mdash; Includes a one-hour flight plus a brief ground lesson.
+    <p>East Texas Regional Airport (KGGG)</p>
+  </div>
+  <form class="form-container" action="mailto:jbandero@icloud.com?subject=Discovery%20Flight%20Request%20-%20123AB%20Flight%20School&cc=" method="post" enctype="text/plain" style="max-width:600px; margin:auto; background:white; padding:2rem; border-radius:16px; box-shadow:0 6px 15px rgba(0,0,0,0.1); display:flex; flex-direction:column; gap:1rem; transition:transform 0.3s;">
+    <label>Full Name</label>
+    <input type="text" name="name" required />
+
+    <label>Email Address</label>
+    <input type="email" name="email" required />
+
+    <label>Phone Number</label>
+    <input type="tel" name="phone" required />
+
+    <label>Preferred Date</label>
+    <input type="date" name="date" />
+
+    <label>Preferred Time</label>
+    <input type="time" name="time" />
+
+    <label>Flight Experience</label>
+    <select name="experience">
+      <option>No experience</option>
+      <option>Some flight time</option>
+      <option>Student pilot</option>
+    </select>
+
+    <label>Additional Notes</label>
+    <textarea name="notes" rows="4" placeholder="Anything you want us to know..."></textarea>
+
+    <button type="submit" style="margin-top:1rem; padding:0.75rem; background:#1e3a8a; color:white; border:none; border-radius:999px; font-size:1rem; font-weight:bold; cursor:pointer; transition:background 0.3s;">Request Discovery Flight</button>
+    <p class="note" style="font-size:0.9rem; color:#475569; text-align:center;"><strong>Auto-confirmation:</strong> After submitting, your email program will send the request to us. You will receive a personal confirmation email with scheduling details.</p>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 123AB Flight School · All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
